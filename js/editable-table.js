@@ -143,7 +143,6 @@ const details = document.getElementById("details");
             }
         }
 
-        const paper = document.querySelector(".paper");
         const picture = document.getElementById("picture");
         const imageFile = document.getElementById("image-file");
         const chooseImage = document.getElementById("choose-image");
@@ -152,7 +151,7 @@ const details = document.getElementById("details");
 
         function fitPaper() {
             const availableWidth = document.documentElement.clientWidth - 24;
-            paper.style.setProperty("--paper-zoom", Math.min(1, availableWidth / 661));
+            document.documentElement.style.setProperty("--paper-scale", Math.min(1, availableWidth / 661));
         }
 
         fitPaper();

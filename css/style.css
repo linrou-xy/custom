@@ -177,22 +177,35 @@ footer {
   }
 
   .query-row {
-    align-items: stretch;
-    flex-direction: column;
-    gap: 16px;
+    display: block;
   }
 
   .field {
-    display: grid;
-    gap: 4px;
+    display: block;
+    margin-top: 16px;
   }
 
-  input {
+  .field:first-child {
+    margin-top: 0;
+  }
+
+  .field label {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .field input {
+    display: block;
     width: 100%;
+    margin-top: 6px;
   }
 
   .actions {
-    margin-inline-start: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0 0;
   }
 
   button {

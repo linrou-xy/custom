@@ -8,13 +8,13 @@ const previewBack = document.getElementById("preview-back");
 
 function runDemoQuery() {
   if (certificate.value.trim() !== certificate.placeholder) {
-    result.textContent = "请输入编号框内的示例编号。";
+    result.textContent = "请输入编号";
     certificate.focus();
     return;
   }
 
   if (!demoCode.value.trim()) {
-    result.textContent = "请输入任意测试密码。";
+    result.textContent = "请输入密码。";
     demoCode.focus();
     return;
   }

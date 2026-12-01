@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 930">
+  <title>动物健康记录 · 演示样张</title>
+  <desc>虚构的动物健康记录，用于展示图片预览交互。</desc>
+  <rect width="720" height="930" fill="#fff"/>
+  <path d="M0 0h720v138H0z" fill="#123755"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+    <text x="44" y="64" font-size="29" font-weight="700" fill="#fff">动物健康记录</text>
+    <text x="44" y="103" font-size="17" fill="#cfe3f4">Animal Health Record · Demo</text>
+    <rect x="535" y="43" width="140" height="36" rx="18" fill="#e4f0fc"/>
+    <text x="605" y="67" text-anchor="middle" font-size="16" font-weight="700" fill="#123755">演示样张</text>
+
+    <rect x="44" y="176" width="632" height="72" rx="10" fill="#f0f6fd"/>
+    <text x="64" y="208" font-size="16" fill="#123755">示例记录编号</text>
+    <text x="64" y="231" font-size="18" fill="#123755">098020260000000001</text>
+
+    <g font-size="18" fill="#152d42">
+      <text x="44" y="307" font-size="21" font-weight="700">动物基本信息</text>
+      <text x="64" y="362">动物类别</text><text x="283" y="362">犬</text>
+      <text x="64" y="416">动物名称</text><text x="283" y="416">示例犬 A</text>
+      <text x="64" y="470">记录用途</text><text x="283" y="470">图片预览演示</text>
+    </g>
+    <path d="M44 328h632M44 382h632M44 436h632M44 490h632" stroke="#d7e4ef"/>
+
+    <text x="360" y="643" text-anchor="middle" font-size="65" font-weight="700" fill="#dce8f1"
+      transform="rotate(-18 360 643)">演示样张</text>
+    <path d="M44 799h632" stroke="#d7e4ef"/>
+    <text x="44" y="839" font-size="16" fill="#42617a">虚构数据 · 仅供界面展示</text>
+    <text x="44" y="870" font-size="14" fill="#42617a">Sample data for interface demonstration only.</text>
+  </g>
+</svg>

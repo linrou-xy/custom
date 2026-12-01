@@ -1,0 +1,399 @@
+:root {
+            color-scheme: light;
+            font-family: "Microsoft YaHei", system-ui, sans-serif;
+            color: #242730;
+            background: #edf0f4;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px;
+            border-bottom: 1px solid #d7dce5;
+            background: #fff;
+        }
+
+        .toolbar button {
+            padding: 7px 13px;
+            border: 1px solid #c4ccda;
+            border-radius: 4px;
+            color: #263954;
+            background: #fff;
+            font: inherit;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .toolbar button:hover {
+            background: #edf3fb;
+        }
+
+        .toolbar button:disabled {
+            color: #79818e;
+            cursor: default;
+        }
+
+        .toolbar-status {
+            flex-basis: 100%;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        .toolbar-status:empty {
+            display: none;
+        }
+
+        .workspace {
+            padding: 18px 12px;
+            overflow-x: auto;
+        }
+
+        .paper {
+            position: relative;
+            width: 661px;
+            height: 947px;
+            margin: 0 auto;
+            background: #fcf9fa;
+            box-shadow: 0 0 0 1px #d9d5d7, 0 5px 22px #2b344418;
+            color: #111;
+            font: 11px/1.1 "Times New Roman", SimSun, "宋体", "Songti SC", "Noto Serif CJK SC", serif;
+            --rule: #514c4d;
+            --subrule: #817a7c;
+            --section: #bfd5e9;
+            --subsection: #e1e8f1;
+            zoom: var(--paper-zoom, 1);
+        }
+
+        .heading-mark {
+            position: absolute;
+            top: 12px;
+            left: 8px;
+            width: 126px;
+            height: 95px;
+        }
+
+        .heading-line.field {
+            position: absolute;
+            width: 374px;
+            height: 20px;
+            padding: 0;
+            text-align: center;
+            color: #080808;
+            font: 16px/1 "Times New Roman", serif;
+        }
+
+        .heading-line.authority-chinese {
+            top: 34px;
+            left: 145px;
+            height: 24px;
+            font: 20px/1 SimHei, "黑体", "Microsoft YaHei", sans-serif;
+        }
+
+        .authority-english-first {
+            top: 56px;
+            left: 145px;
+        }
+
+        .authority-english-second {
+            top: 74px;
+            left: 148px;
+        }
+
+        .heading-line.certificate-chinese {
+            top: 99px;
+            left: 153px;
+            font: 18px/1 SimHei, "黑体", "Microsoft YaHei", sans-serif;
+            letter-spacing: 9px;
+            text-indent: 9px;
+        }
+
+        .heading-line.certificate-english {
+            top: 122px;
+            left: 153px;
+            height: 21px;
+            font-size: 18px;
+        }
+
+        .picture {
+            position: absolute;
+            top: 28px;
+            left: 562px;
+            width: 58px;
+            height: 58px;
+        }
+
+        .picture img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .picture img[hidden] {
+            display: none;
+        }
+
+        .page-details {
+            position: absolute;
+            top: 94px;
+            left: 466px;
+            width: 180px;
+            text-align: left;
+        }
+
+        .page-number {
+            margin-left: 19px;
+            width: 156px;
+            font-size: 11px;
+        }
+
+        .reference-number {
+            display: grid;
+            grid-template-columns: 62px 118px;
+            margin-top: 2px;
+        }
+
+        .page-details .field {
+            padding: 0;
+        }
+
+        .reference-number .serial-number {
+            font-family: Arial, sans-serif;
+        }
+
+        .form-table {
+            position: absolute;
+            top: 153px;
+            left: 45px;
+            width: 590px;
+            table-layout: fixed;
+            border-collapse: separate;
+            border-spacing: 0;
+            border-top: 1px solid var(--rule);
+            border-left: 1px solid var(--rule);
+        }
+
+        .form-table tr {
+            height: var(--row-height);
+        }
+
+        .form-table td,
+        .form-table th {
+            padding: 0;
+            border-right: 1px solid var(--subrule);
+            border-bottom: 1px solid var(--subrule);
+            vertical-align: middle;
+            text-align: center;
+        }
+
+        .form-table :is(td, th):last-child {
+            border-right-color: var(--rule);
+        }
+
+        .party-end td,
+        .section th,
+        .statement-row td {
+            border-bottom-color: var(--rule);
+        }
+
+        .section th {
+            background: var(--section);
+            text-align: left;
+            font-weight: 700;
+        }
+
+        .subsection th {
+            padding-left: 10px;
+            background: var(--subsection);
+            text-align: left;
+            font-weight: 400;
+        }
+
+        .left td {
+            text-align: left;
+        }
+
+        .party-information {
+            display: grid;
+            grid-template-columns: 59px minmax(0, 1fr);
+            align-items: center;
+        }
+
+        .field {
+            display: block;
+            width: 100%;
+            min-width: 0;
+            height: 13px;
+            margin: 0;
+            padding: 0 3px;
+            border: 0;
+            border-radius: 0;
+            outline: none;
+            color: inherit;
+            background: transparent;
+            font: inherit;
+            text-align: inherit;
+        }
+
+        .field:hover,
+        .field:focus {
+            background: #fff8d7;
+        }
+
+        .field:focus {
+            outline: 1px solid #436c9b;
+            outline-offset: -1px;
+        }
+
+        .small {
+            height: 9px;
+            font-size: 9px;
+        }
+
+        .identification-labels td:nth-child(2) .field:last-child {
+            padding-inline: 1px;
+            font-size: 7.5px;
+        }
+
+        .section .field {
+            padding-left: 1px;
+        }
+
+        .subsection .field {
+            height: 12px;
+            padding-left: 0;
+            font-size: 10px;
+        }
+
+        .lab-values td {
+            padding-top: 2px;
+            vertical-align: top;
+        }
+
+        .statement-row td {
+            vertical-align: top;
+            text-align: left;
+        }
+
+        .statement {
+            position: relative;
+            height: 312px;
+            padding: 1px 3px 0;
+        }
+
+        .statement > .field {
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+        .statement textarea {
+            height: 38px;
+            margin-top: 13px;
+            resize: none;
+        }
+
+        .statement .statement-marker {
+            text-align: center;
+        }
+
+        .signoff {
+            position: absolute;
+            right: 24px;
+            bottom: 1px;
+            left: 5px;
+            display: grid;
+            grid-template-columns: 134px 256px 167px;
+            align-items: center;
+        }
+
+        .stamp {
+            padding-right: 12px;
+            text-align: center;
+        }
+
+        .signoff-field {
+            display: grid;
+            grid-template-columns: 71px minmax(0, 1fr);
+            align-items: end;
+        }
+
+        .signoff-middle .signoff-field:last-child {
+            grid-template-columns: 96px minmax(0, 1fr);
+        }
+
+        .signoff-right .signoff-field:first-child {
+            grid-template-columns: 64px minmax(0, 1fr);
+        }
+
+        .signoff-right .signoff-field:last-child {
+            grid-template-columns: 46px minmax(0, 1fr);
+        }
+
+        .signoff-field .field {
+            height: 12px;
+            padding-left: 0;
+        }
+
+        .signoff-field .entry {
+            border-bottom: 1px solid var(--subrule);
+        }
+
+        .footnote {
+            position: absolute;
+            top: 875px;
+            right: 39px;
+            left: 32px;
+            border-top: 1px solid #b7afb2;
+        }
+
+        .footnote .field {
+            height: 8px;
+            padding-left: 0;
+            font-size: 7px;
+        }
+
+        @page {
+            size: A4 portrait;
+            margin: 0;
+        }
+
+        @media print {
+            :root,
+            body {
+                background: #fff;
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .toolbar {
+                display: none;
+            }
+
+            .workspace {
+                padding: 0;
+                overflow: visible;
+            }
+
+            .paper {
+                margin: 0 auto;
+                box-shadow: none;
+                zoom: 1.18;
+            }
+
+            .field:hover,
+            .field:focus {
+                outline: none;
+                background: transparent;
+            }
+        }

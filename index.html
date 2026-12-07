@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy"
     content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; script-src 'self' file:; form-action 'none'; base-uri 'none'">
-  <title>证书查询演示</title>
+  <title>海关政务服务</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -25,7 +25,7 @@
             <span>证书编号/<span lang="en">Certificate No.</span></span>
           </label>
           <input id="certificate" type="text" inputmode="numeric" maxlength="18"
-            placeholder="098020260000000001" autocomplete="off" aria-describedby="notice">
+            value="098020260000000001" placeholder="098020260000000001" autocomplete="off" aria-describedby="notice">
         </div>
 
         <div class="field">
@@ -49,18 +49,6 @@
   <div class="divider" aria-hidden="true"></div>
 
   <footer>网站管理　|　联系方式　|　使用帮助　|　网站地图　|　关于我们</footer>
-
-
-  <dialog class="preview" id="preview" aria-labelledby="preview-title">
-    <div class="preview-bar">
-      <button id="preview-back" type="button">返回查询</button>
-      <h1 id="preview-title">演示结果预览</h1>
-    </div>
-    <div class="preview-content">
-      <img src="images/demo-result.svg" width="720" height="930"
-        alt="动物健康记录演示样张，包含虚构示例信息">
-    </div>
-  </dialog>
 </body>
 
 </html>

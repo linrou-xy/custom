@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: clamp(12px, 3vw, 32px);
+  background: #eef1f5;
+  color: #172536;
+  font: 14px/1.5 Arial, "Microsoft YaHei", sans-serif;
+}
+
+.pages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.pages img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  background: #fff;
+  box-shadow: 0 2px 12px #14243a27;
+}
+
+.empty {
+  margin: 40px 0;
+  text-align: center;
+  color: #6b7686;
+}
+
+.empty[hidden] {
+  display: none;
+}

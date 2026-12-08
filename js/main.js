@@ -5,7 +5,7 @@ const reset = document.getElementById("reset");
 const result = document.getElementById("result");
 
 
-const PASSWORD = "12345";
+const PASSWORD = "12";
 
 function runDemoQuery() {
   if (certificate.value.trim() !== certificate.placeholder) {

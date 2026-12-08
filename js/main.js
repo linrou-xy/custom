@@ -4,6 +4,9 @@ const search = document.getElementById("search");
 const reset = document.getElementById("reset");
 const result = document.getElementById("result");
 
+
+const PASSWORD = "12345";
+
 function runDemoQuery() {
   if (certificate.value.trim() !== certificate.placeholder) {
     result.textContent = "请输入编号";
@@ -17,7 +20,11 @@ function runDemoQuery() {
     return;
   }
 
-  demoCode.value = "";
+  if (demoCode.value.trim() !== PASSWORD) {
+    window.location.href = "verify-failed.html";
+    return;
+  }
+
   result.textContent = "";
   window.location.href = "result.html";
 }
@@ -34,7 +41,7 @@ for (const input of [certificate, demoCode]) {
 }
 
 reset.addEventListener("click", () => {
-  certificate.value = "";
+  certificate.value = certificate.defaultValue;
   demoCode.value = "";
   result.textContent = "";
   certificate.focus();

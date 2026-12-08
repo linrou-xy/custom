@@ -1,0 +1,185 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  background: #f6f7fb;
+  color: #303133;
+  font: 15px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---- 椤堕儴鏍?---- */
+.bar {
+  position: relative;
+  flex: 0 0 49px;
+  height: 49px;
+  background: #111;
+  color: #fff;
+}
+
+.bar-btn {
+  position: absolute;
+  top: 27.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #fff;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.bar-close {
+  left: 10px;
+  width: 36px;
+  height: 36px;
+}
+
+.bar-close svg {
+  width: 16px;
+  height: 16px;
+}
+
+.bar-search {
+  right: 47px;
+  width: 34px;
+  height: 34px;
+}
+
+.bar-search svg {
+  width: 19px;
+  height: 19px;
+}
+
+.bar-more {
+  right: 12px;
+  width: 34px;
+  height: 34px;
+}
+
+.bar-more svg {
+  width: 21px;
+  height: 5px;
+}
+
+.bar-title {
+  position: absolute;
+  top: 11px;
+  right: 72px;
+  left: 72px;
+  text-align: center;
+}
+
+.bar-title span {
+  display: block;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.bar-title small {
+  display: block;
+  margin-top: 2px;
+  color: #8a8a8a;
+  font-size: 11px;
+  letter-spacing: 0.4px;
+  line-height: 12px;
+}
+
+/* ---- 寮圭獥 ---- */
+.stage {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.dialog {
+  width: 100%;
+  max-width: 389px;
+  padding: 36px 0 35px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.dialog-icon {
+  display: block;
+  width: 66px;
+  height: 66px;
+  margin: 0 auto;
+}
+
+.dialog h1 {
+  margin: 29px 0 0;
+  color: #303133;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 26px;
+}
+
+.dialog-text {
+  width: 59.13%;
+  margin: 13px 0 0 32.65%;
+  padding: 0;
+  color: #606266;
+  font-size: 16px;
+  line-height: 25px;
+  text-align: left;
+}
+
+.dialog-text span {
+  display: block;
+  white-space: nowrap;
+}
+
+.dialog-close {
+  display: inline-block;
+  min-width: 113px;
+  height: 35px;
+  margin: 25px 0 0;
+  padding: 0 25px;
+  border: 1px solid #409eff;
+  border-radius: 6px;
+  background: #fff;
+  color: #409eff;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.dialog-close:focus-visible {
+  outline: 2px solid #a0cfff;
+  outline-offset: 2px;
+}
+
+@media (max-width: 380px) {
+  .dialog-text {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 340px) {
+  .dialog-text {
+    margin-left: 28%;
+    font-size: 14px;
+  }
+}
+
+
+
+
+

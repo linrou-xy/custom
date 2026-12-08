@@ -1,4 +1,4 @@
-﻿* {
+* {
   box-sizing: border-box;
 }
 
@@ -8,8 +8,6 @@ body {
 }
 
 body {
-  display: flex;
-  flex-direction: column;
   margin: 0;
   background: #f6f7fb;
   color: #303133;
@@ -17,93 +15,12 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* ---- 椤堕儴鏍?---- */
-.bar {
-  position: relative;
-  flex: 0 0 49px;
-  height: 49px;
-  background: #111;
-  color: #fff;
-}
-
-.bar-btn {
-  position: absolute;
-  top: 27.5px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: #fff;
-  transform: translateY(-50%);
-  cursor: pointer;
-}
-
-.bar-close {
-  left: 10px;
-  width: 36px;
-  height: 36px;
-}
-
-.bar-close svg {
-  width: 16px;
-  height: 16px;
-}
-
-.bar-search {
-  right: 47px;
-  width: 34px;
-  height: 34px;
-}
-
-.bar-search svg {
-  width: 19px;
-  height: 19px;
-}
-
-.bar-more {
-  right: 12px;
-  width: 34px;
-  height: 34px;
-}
-
-.bar-more svg {
-  width: 21px;
-  height: 5px;
-}
-
-.bar-title {
-  position: absolute;
-  top: 11px;
-  right: 72px;
-  left: 72px;
-  text-align: center;
-}
-
-.bar-title span {
-  display: block;
-  font-size: 18px;
-  font-weight: 500;
-  line-height: 20px;
-}
-
-.bar-title small {
-  display: block;
-  margin-top: 2px;
-  color: #8a8a8a;
-  font-size: 11px;
-  letter-spacing: 0.4px;
-  line-height: 12px;
-}
-
-/* ---- 寮圭獥 ---- */
 .stage {
   display: flex;
-  flex: 1;
   align-items: center;
   justify-content: center;
-  padding: 0 20px;
+  min-height: 100%;
+  padding: 20px;
 }
 
 .dialog {
@@ -178,8 +95,3 @@ body {
     font-size: 14px;
   }
 }
-
-
-
-
-
